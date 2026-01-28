@@ -1,0 +1,13 @@
+input {
+  border: 1px solid gray;
+  margin-top: 5px;
+  font-size: 18px;
+  padding: 4px;
+}
+button {
+  background: seagreen;
+  color: white;
+  margin-top: 5px;
+  font-size: 18px;
+  padding: 4px;
+}
